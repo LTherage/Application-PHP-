@@ -1,0 +1,22 @@
+stages:
+  - composer
+  - quality
+
+Composer install:
+  stage: composer
+  tags:
+    - composer
+  script:
+    - composer install
+  artifacts:
+    expire_in: 2 hrs
+    paths:
+      - vendor
+
+Quality:
+  stage: quality
+  tags:
+    - composer
+  script:
+    - php ./vendor/bin/phpunit
+    - php ./vendor/bin/phpstan analyse src tests --level=7

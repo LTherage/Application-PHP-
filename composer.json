@@ -1,0 +1,24 @@
+{
+    "name": "dev-web/first-app-web",
+    "description": "Première application web sans framework",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "DevWeb\\FirstAppWeb\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Fred Hemery",
+            "email": "fred.hemery@univ-artois.fr"
+        }
+    ],
+    "require": {
+        "jenssegers/blade": "^2.0",
+        "pecee/simple-router": "^5.4"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.3",
+        "phpstan/phpstan": "^2.1"
+    }
+}
