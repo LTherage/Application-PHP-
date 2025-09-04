@@ -506,5 +506,5 @@ Temporary Items
 # Build data
 /build/
 .idea
-
+datas/donnees.txt
 
