@@ -13,7 +13,7 @@ On utilisera le modèle MVC (Modèle-Vue-Contrôleur) pour réaliser cette appli
 - Un modèle est une classe qui permet de stocker des données. Dans notre implémentation, un tableau associatif
   accessible à partir d'une interface qui regroupe des fonctions proches de celles utilisées par une base de données.
 - Une librairie qui permet de gérer un modèle de vue. Nous utiliserons la librairie proche de Blade qui sera utilisée
-  dans le cadriciel Laravel : [jenssegers/blade](https://github.com/jenssegers/blade).
+  dans le cadriciel Laravel : [eftec/bladeone](https://github.com/EFTEC/BladeOne).
 - Un routeur qui permet de rediriger les requêtes vers le bon contrôleur. Nous utiliserons la librairie
   [pecee/simple-router](https://github.com/skipperbent/simple-php-router) pour gérer le routage qui est très simple à
   utiliser et donc les mécanismes utilisés sont proches de ceux utilisés par Laravel.
