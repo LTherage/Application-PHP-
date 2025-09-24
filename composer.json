@@ -4,7 +4,7 @@
     "type": "project",
     "autoload": {
         "psr-4": {
-            "DevWeb\\FirstAppWeb\\": "src/"
+            "Ludovic\\Tp5\\": "src/"
         }
     },
     "authors": [
